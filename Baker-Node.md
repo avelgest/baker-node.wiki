@@ -1,5 +1,6 @@
 # Baker Node
-![Four baker nodes with different target types](https://user-images.githubusercontent.com/111190478/233557038-76296482-5dc6-41ff-8e94-f1515c189937.png)
+![Four baker nodes with different target types](https://user-images.githubusercontent.com/111190478/233650381-9a624f2c-072b-42f2-a937-a68360784a02.png)
+*Baker nodes with different target types set*
 
 ## Inputs
 ### Color
@@ -26,8 +27,8 @@ In other words when a synced node is baked all other synced baker nodes in the m
 
 ### Target Image
 The image data-block to bake to when **Target Type** is *Image (UV)* or *Image (Plane)*.
-If this is blank and **Create Missing Targets** is enabled then an image will be created automatically
-when the node is baked.
+If this is blank and [[Create Missing Targets|Add-on-Preferences#create-missing-targets]] is enabled then 
+an image will be created automatically when the node is baked.
 
 ### UV Map
 *Image (UV)* only. The name of the UV map to use when baking.
@@ -50,8 +51,8 @@ or discard the changes (e.g. by using *Discard Image Changes* in the node's cont
 
 If a color attribute with this name does not exist on the active object 
 then it will be created automatically when then node is baked.
-If this is left blank and **Create Missing Targets** is enabled then it will be set to a unique value 
-before baking.
+If this is left blank and [[Create Missing Targets|Add-on-Preferences#create-missing-targets]]
+is enabled then it will be set to a unique value before baking.
 
 ### Operation
 *Sculpt mask* only.
@@ -65,7 +66,7 @@ Settings that can be viewed and changed by clicking the gear icon to the right o
 
 ### Bake Samples
 The maximum number of samples that Cycles should use when baking.
-Defaults to the value set in the [[add-on preferences|Preferences]].
+Defaults to the value set in the [[add-on preferences|Add-on-Preferences#default-samples]].
 
 ### Object
 If set then this object is used instead of the active object when baking. 
