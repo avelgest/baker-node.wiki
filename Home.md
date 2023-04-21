@@ -1,4 +1,4 @@
 ## Welcome to the Baker Node wiki!
 
-### [Baker]
-### [Preferences]
+### [[Baker]]
+### [[Preferences]]
