@@ -1,10 +1,14 @@
 # Baker Node
-![Four baker nodes with different target types](https://user-images.githubusercontent.com/111190478/233650381-9a624f2c-072b-42f2-a937-a68360784a02.png)
+![Four baker nodes with different target types](https://github.com/avelgest/baker-node/assets/111190478/4c5ae06f-e2f1-4838-bf7f-83669f0ee522)
+
 *Baker nodes with different target types set*
 
 ## Inputs
 ### Color
 The value to bake. Can be connected to a scalar, color, or vector socket.
+
+### Alpha In
+The alpha to bake. Not available for the *Sculpt Mask* target type.
 
 
 ## Properties
@@ -60,6 +64,10 @@ How to combine the existing sculpt mask with the result of the bake.
 This can be **Replace**, **Add**, **Subtract** or **Multiply**.
 *Replace* is the default and completely replaces the existing mask.
 
+### Grayscale Method
+*Sculpt mask* only.
+How to convert the color input into a grayscale value.
+This can be **Average**, **Luminance** or **Red**
 
 ## Additional Settings
 Settings that can be viewed and changed by clicking the gear icon to the right of the **Target Type** box.
@@ -73,6 +81,19 @@ If set then this object is used instead of the active object when baking.
 Ignored if **Target Type** is *Image (Plane)*.
 
 ## Outputs
-### Baked
+### Baked Color
+*Image (UV)* or *Color Attribute* only.
+
 RGB color from the node's bake target. This behaves as if the node were an *Image Texture Node* 
 (for an *Image (UV)* target) or a *Color Attribute Node* (for a *Color Attribute* target).
+
+### Baked Alpha
+*Image (UV)* or *Color Attribute* only.
+
+Alpha from the node's bake target. Behaves similarly to *Baked Color*
+
+### Preview
+*Sculpt Mask* only.
+
+Can be connected to the *Surface* socket of a *Material Output* node to display a preview of 
+what the sculpt mask will look like after baking with the *Operation* set to *Replace*.
