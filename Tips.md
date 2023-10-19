@@ -1,6 +1,4 @@
-# Tips
-
-## Image Sequences
+# Image Sequences
 
 <img align="right"
 src="https://github.com/avelgest/baker-node/assets/111190478/2ecbc6b6-14b4-494a-9d9a-a51461c40210"
@@ -59,7 +57,7 @@ correct values.
 3. When baked, the existing image files of the image sequence will be overwritten.
 
 
-## Masking
+# Masking
 
 ![Masking Setup](https://github.com/avelgest/baker-node/assets/111190478/3e7c34d3-e2d1-476d-8fd5-4a8624321d34)
 
